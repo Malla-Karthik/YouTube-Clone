@@ -1,0 +1,29 @@
+.side-bar{
+    background-color: white;
+    width: 80px; 
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 57px;
+    z-index: 101;
+
+}
+.sidebar-link{
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.sidebar-link:hover{
+    background-color: rgb(235, 235, 235);
+}
+.sidebar-link img{
+    height: 25px;
+
+}
+.sidebar-link div{
+    font-family: Robot, Arial;
+    font-size: 10px;
+    margin-top: 4px;
+}

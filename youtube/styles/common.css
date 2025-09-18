@@ -1,0 +1,11 @@
+p{
+    font-size: Roboto , Arial;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+body{
+    margin: 0;  
+    margin-bottom: 100px;
+    padding: 81px 25px 40px 99px;
+    background-color: rgb(247, 246, 246);
+}
